@@ -6,6 +6,7 @@
 
 *专注本地优先的 AI 科研效率工具、机器人视觉与标定、以及端侧嵌入式工作流。*
 
+[![Homepage](https://img.shields.io/badge/Homepage-xiaoma--77.github.io-2563eb?style=flat-square&logo=githubpages&logoColor=white)](https://xiaoma-77.github.io/)
 [![GitHub Profile](https://img.shields.io/badge/GitHub-XiaoMa--77-181717?style=flat-square&logo=github)](https://github.com/XiaoMa-77)
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-Venue%20Radar-0969da?style=flat-square&logo=githubpages)](https://xiaoma-77.github.io/venue-radar/)
 [![License](https://img.shields.io/badge/Open%20Source-MIT-2ea44f?style=flat-square)](https://github.com/XiaoMa-77?tab=repositories)
